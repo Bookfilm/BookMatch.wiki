@@ -59,3 +59,16 @@ Usuarios:
 * **Objetivo**: Empezar a programar la página landing page
 * **Resumen**: Decidimos el contenido que iba a tener, paleta de colores. Trabajamos en VSCode con la extensión “Live Share” y  Google Font. También designamos que cada miembro tendrá un turno para documentar. La próxima reunión será el día 07/09 para continuar con la página.
 
+**hs | DocumentaciónDaily 4°: Lunes 08/09 | 17.30: US04 - Soledad
+* **Asistencia:
+
+* **US01  →Claudia
+* **US02  → Ana
+* **US03  → Nadia
+* **US04 →Soledad
+* **US05  →Yohana
+
+
+* **Objetivo:
+* **Revisar los pasos a seguir en el sprint 1
+* **Resumen: Decidimos el formato del menú dropdown, todo lo relacionado con  las ventas , el  horario de atención , las preguntas frecuentes y las * * * * **opciones  de pago para las consultas de los usuarios .

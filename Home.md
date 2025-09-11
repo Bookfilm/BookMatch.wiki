@@ -49,10 +49,7 @@ Usuarios:
 
 **Daily 2° | Viernes 05/09 | 19:00hs  | Documentación: US02 - Ana**
 
-**Asistencia**:
-
-US01  → Claudia | US02  → Ana | US03  → Nadia | US04  → Soledad | US05  → Yohana
-
+* **Asistencia**: US01  → Claudia | US02  → Ana | US03  → Nadia | US04  → Soledad | US05  → Yohana
 * **Objetivo**: Revisar actividad de sprint 1
 * **Resumen**: Decidimos replantear la idea de ser una página que intercambia libros en la comunidad a ser una página de compra y venta de libros. También decidimos qué páginas íbamos a hacer para el sprint 1°.
 

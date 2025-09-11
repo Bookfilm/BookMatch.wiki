@@ -1,1 +1,48 @@
-Welcome to the BookMatch-FS wiki!
+## BookMatch
+Bienvenido a la Wiki del proyecto “BookMatch” donde haremos un registro de todas las actividades, documentación, políticas de seguridad, ciberseguridad,  y tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
+
+## Descripción del Proyecto 📚
+BookMatch es una página web donde cada usuario registrará sus datos, contraseña y subir los datos de cada libro que tenga creando un registro personal y a su vez podrá seleccionar otros libros de otros usuarios y pretender hacer "match" para obtener un préstamo, lo cual concertará una cita para entregar el libro.
+
+
+## Fundamentación🔈
+Una vez adquirido el libro el usuario no obtiene otro rédito del mismo, para adquirir uno nuevo genera una nueva inversión y desde el punto de vista ambiental el impacto que se produce por la escasa reutilización del mismo.
+
+## Integrantes y Roles👥
+Oyente:
+Gabriel Pavon Molina [gabipavonmolina@gmail.com](mailto:gabipavonmolina@gmail.com)
+GitHub: gavipavon01
+
+Aprobada SGC:
+Contenidos: Yohana Eugenia Grosso [yohi.grosso@gmail.com](mailto:yohi.grosso@gmail.com)
+Github: yohig
+
+| Nombre | Rol | Correo | Github | DNI |
+| :---- | :---- | :---- | :---- | :---- |
+| Anabella Lujan Medrano | Scrum Master  | Analujan761@gmail.com | Anaabella  | 46717059 |
+| Nadia Anahí Zambón | Desarrollador | Nadianahi.20@gmail.com | Nadiazambon | 32589779  |
+| Claudia Del Pilar Farias  | Desarrollador | claudiafarias1881@gmail.com | Claudiafarias2022 |  28432825  |
+| Gabriel Agustin Pavon Molina | Oyente | gabi.pavonmolina@gmail.com | gabipavon01 |  43273165  |
+| Yohana Eugenia Grosso  | Desarrollador | yohi.grosso@gmail.com | yohigf | 33061552 |
+| Maria Soledad Scarlata | Desarrollador | scarlatamarias@gmail.com | mariasoledadscarlata |  21967307  |
+
+# Dailys
+
+## **Sprint 1°**
+
+Configuración Inicial y Documentación (02/09/25 - 16/09/25)
+Usuarios:
+
+* US01  → Claudia
+* US02  → Ana
+* US03  → Nadia
+* US04  → Soledad
+* US05  → Yohana
+* US06  → Gabriel
+
+**Daily 1°: Miércoles 03/09 | 20:30 | Documentación: US01 \- Claudia** 
+
+* **Asistencia completa**  
+* **Objetivo**: Definir diseño del logo, fuente de la página y colores.  
+* **Resumen:**  US06-Gabi: Diseñó el logo  
+  Entre todos seleccionamos los colores, fuente de la pagina y colores. quedamos en reunirnos el día sábado 06/09 a las 16 hs para comenzar a programar la página web. 

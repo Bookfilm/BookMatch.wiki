@@ -53,3 +53,9 @@ Usuarios:
 * **Objetivo**: Revisar actividad de sprint 1
 * **Resumen**: Decidimos replantear la idea de ser una página que intercambia libros en la comunidad a ser una página de compra y venta de libros. También decidimos qué páginas íbamos a hacer para el sprint 1°.
 
+**Daily 3°: Sábado 06/09 | 16.30hs | Documentación: US03 - Nadia**
+
+* **Asistencia completa** 
+* **Objetivo**: Empezar a programar la página landing page
+* **Resumen**: Decidimos el contenido que iba a tener, paleta de colores. Trabajamos en VSCode con la extensión “Live Share” y  Google Font. También designamos que cada miembro tendrá un turno para documentar. La próxima reunión será el día 07/09 para continuar con la página.
+

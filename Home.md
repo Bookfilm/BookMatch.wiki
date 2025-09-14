@@ -71,8 +71,13 @@ completar
 **Daily 6°: Lunes 08/09 | 17.30hs | Documentación: US06 - Gabi**
 completar
 
-**Daily 7°: Lunes 08/09 | 17.30hs | Documentación: US01 - Claudia**
-completar
+**Daily 7°: Jueves 11/09 | 18:00hs | Documentación: US01 - Claudia**
+* **Asistencia:** Completa.
+* **Objetivo:**  Completar Sprint 01 Full Stack y revisar Evidencia N°5 Proyecto Integrador.
+
+* **Resumen:** *  Frontend: se revisó la producción del sitio que contenga las páginas candidatas y cumpla con los requisitos.  
+  Backend: Modularización de códigos. Commits de script .sql base de datos, Index, Contacto, JS.
+
 
 **Daily 8°: Lunes 13/09 | 15.00hs | Documentación: US02 - Ana**
 * **Asistencia:** US01  → Claudia | US02  → Ana | US03  → Nadia | US04  → Soledad

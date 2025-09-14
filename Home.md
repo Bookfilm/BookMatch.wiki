@@ -82,11 +82,14 @@ completar
 **Daily 8°: Lunes 13/09 | 15.00hs | Documentación: US02 - Ana**
 
 * **Asistencia:** US01  → Claudia | US02  → Ana | US03  → Nadia | US04  → Soledad
-* **Objetivo:** Hacer la paginas responsive,completar planilla de historial de usuario, control del menú iterativo y diagramas
+* **Objetivo:** Hacer la paginas responsive, completar planilla de historial de usuario, control del menú iterativo y diagramas
 * **Resumen:** Rellenamos la planilla de historial de usuario, soledad realizo la modularization del menu iterativo y modifico la pagina de contactos. Con el grupo 1 (US01, US02 y US03) vimos de hacer la pagina top ventas responsive. Ana agrego las clases al menu iterativo y controlo que los integrantes tengan la mayoría de las cosas realizadas para la entrega del sprint 1°
 
 **Daily 9°: Domingo 14/09 | 16.00hs | Documentación: US03 - Nadia**
 
-* **Asistencia:** Completa
-* **Objetivo:**
-* **Resumen:**
+* **Asistencia:** Claudia, Soledad, Anabella, Johana, Nadia.
+* **Objetivo:** terminar IEEE830, terminar Responsive, trabajar en Readme, hacer boton de carrito de compras
+* **Resumen:** Johana y Soledad hacen boton de compras online.
+Anabella trabaja en el correcto funcionamiento Responsive.
+ Claudia edito el formulario IEEE830 
+Nadia edito el readmi .

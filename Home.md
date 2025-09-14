@@ -83,5 +83,3 @@ completar
 * **Asistencia Completa**
 * **Objetivo:**
 * **Resumen:**
-
-*

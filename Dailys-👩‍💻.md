@@ -63,3 +63,9 @@ completar
 Anabella trabaja en el correcto funcionamiento Responsive.
  Claudia edito el formulario IEEE830 
 Nadia edito el readmi .
+
+**Daily 10°: Lunes 15/09 | 17:00hs | Documentación: US04 - Soledad**
+
+* **Asistencia:** Claudia, Soledad, Anabella, Nadia, Gabriel.
+* **Objetivo** Se verífico que las tareas del sprint n° 1 se encuentren listas para la entrega.
+* **Resumen** Gabriel lleno la planilla de historias de usuario, Anabella y Claudia chequearon todo lo que hay que entregar.

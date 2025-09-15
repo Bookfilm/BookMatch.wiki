@@ -1,6 +1,4 @@
-# Dailys 👩‍💻
-
-### **Sprint 1°**
+## **Sprint 1°**
 
 Configuración Inicial y Documentación (02/09/25 - 16/09/25)
 Usuarios:

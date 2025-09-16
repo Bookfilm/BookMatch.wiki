@@ -41,7 +41,8 @@ Objetivo: Seguimos trabajando en el Sprint 1
 Resumen: Nos dividimos en dos grupos para avanzar con la programación, el grupo 1 (An, Nadia, Claudia)  trabajo sobre la página de top 20 de ventas, agregaron el sidebar y el footer y el grupo 2 (Sole, Yohi, Gabi)  trabajo en el botón de contacto, agregando un formulario.
 
 **Daily 6°: Lunes 08/09 | 17.30hs | Documentación: Gabi**
-completar
+ Grupo 2 (Yohi, Soledad y Gabi) creamos un formulario de contacto para la página de BookMatch con campos de nombre, correo, asunto, número de orden y mensaje. Añadimos un botón destacado y una sección con información de la empresa, todo con estilo Html y Css. Grupo 1 (Ana, Claudia y Nadia) terminaron la página de top ventas, empezaron a ver como hacerla responsive e investigar cómo usar wordpress. 
+
 
 **Daily 7°: Jueves 11/09 | 18:00hs | Documentación: Claudia**
 

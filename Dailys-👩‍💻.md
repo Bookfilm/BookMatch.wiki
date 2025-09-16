@@ -36,7 +36,9 @@ Usuarios:
 * **Resumen:** Decidimos el formato del menú, todo lo relacionado con  las ventas , el  horario de atención , las preguntas frecuentes y las opciones de pago para las consultas de los usuarios.
 
 **Daily 5°: Lunes 08/09 | 17.30hs | Documentación: Yohana**
-completar
+Asistencia: Completa
+Objetivo: Seguimos trabajando en el Sprint 1
+Resumen: Nos dividimos en dos grupos para avanzar con la programación, el grupo 1 (An, Nadia, Claudia)  trabajo sobre la página de top 20 de ventas, agregaron el sidebar y el footer y el grupo 2 (Sole, Yohi, Gabi)  trabajo en el botón de contacto, agregando un formulario.
 
 **Daily 6°: Lunes 08/09 | 17.30hs | Documentación: Gabi**
 completar

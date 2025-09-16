@@ -39,9 +39,9 @@ Configuración Inicial y Documentacion (02/09/25 - 16/09/25)
 ***
 
 **Daily 5°: Lunes 08/09 | 17.30hs | Documentación: Yohana**
-Asistencia: Completa
-Objetivo: Seguimos trabajando en el Sprint 1
-Resumen: Nos dividimos en dos grupos para avanzar con la programación, el grupo 1 (An, Nadia, Claudia)  trabajo sobre la página de top 20 de ventas, agregaron el sidebar y el footer y el grupo 2 (Sole, Yohi, Gabi)  trabajo en el botón de contacto, agregando un formulario.
+* **Asistencia:** Completa
+* **Objetivo:** Seguimos trabajando en el Sprint 1
+* **Resumen:** Nos dividimos en dos grupos para avanzar con la programación, el grupo 1 (An, Nadia, Claudia)  trabajo sobre la página de top 20 de ventas, agregaron el sidebar y el footer y el grupo 2 (Sole, Yohi, Gabi)  trabajo en el botón de contacto, agregando un formulario.
 
 ***
 
@@ -81,5 +81,12 @@ Nadia editó el readme.
 **Daily 10°: Lunes 15/09 | 17:00hs | Documentación: Soledad**
 
 * **Asistencia:** Claudia, Soledad, Anabella, Nadia, Gabriel.
-* **Objetivo** Se verificó que las tareas del sprint n° 1 se encuentren listas para la entrega.
-* **Resumen** Gabriel llenó la planilla de historias de usuario, Anabella y Claudia chequearon todo lo que hay que entregar.
+* **Objetivo** Revisar sprint 1°.
+* **Resumen** Se verificó que las tareas del sprint n° 1 se encuentren listas para la entrega. Gabriel llenó la planilla de historias de usuario, Anabella, Nadia y Claudia chequearon todo lo que hay que entregar.
+
+***
+
+**Daily 11°: Martes 16/09 | 17:00hs | Documentación: Yohi**
+* **Asistencia: Completa**
+* **Objetivo:** Entregar el sprint 1°
+* **Resumen:** Todos hicimos los commits para poder completar el sprint 1

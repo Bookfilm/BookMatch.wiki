@@ -9,8 +9,7 @@ Configuración Inicial y Documentacion (02/09/25 - 16/09/25)
 
 * **Asistencia:** Completa. 
 * **Objetivo:** Definir diseño del logo, fuente de la página y colores.  
-* **Resumen:**  US06-Gabi: Diseñó el logo  
-  Entre todos seleccionamos los colores, fuente de la pagina y colores. quedamos en reunirnos el día sábado 06/09 a las 16hs para comenzar a programar la página web. 
+* **Resumen:**  Gabi: Diseñó el logo. Entre todos seleccionamos los colores, fuente de la pagina y colores. quedamos en reunirnos el día sábado 06/09 a las 16hs para comenzar a programar la página web. 
 
 ***
 

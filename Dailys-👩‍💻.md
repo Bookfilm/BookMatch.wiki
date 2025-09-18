@@ -85,7 +85,8 @@ Nadia editó el readme.
 
 ***
 
-**Daily 11°: Martes 16/09 | 17:00hs | Documentación: Yohi**
+
+**Daily 11°: Jueves 1/09 | 17:00hs | Documentación: Yohi**
 * **Asistencia: Completa**
 * **Objetivo:** Entregar el sprint 1°
 * **Resumen:** Todos hicimos los commits para poder completar el sprint 1

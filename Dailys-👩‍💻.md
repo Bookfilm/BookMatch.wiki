@@ -90,3 +90,8 @@ Nadia editó el readme.
 * **Asistencia: Completa**
 * **Objetivo:** Entregar el sprint 1°
 * **Resumen:** Todos hicimos los commits para poder completar el sprint 1
+
+**Daily 12°: Jueves 19/09 | 17:00hs | Documentación: Soledad**
+* **Asistencia: Completa**
+* **Objetivo:** Entregar el sprint 1°
+* **Resumen:** Se modifico el sitio web Bookfilm de wordpress siguiendo las consignas del sprint n°1, hubo un problema con el host de infinity free y se suspendio el dominio provocando que los usuarios no puedan ingresar al sitio.

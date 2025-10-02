@@ -95,3 +95,8 @@ Nadia editó el readme.
 * **Asistencia: Completa**
 * **Objetivo:** Entregar el sprint 1°
 * **Resumen:** Se modifico el sitio web Bookfilm de wordpress siguiendo las consignas del sprint n°1, hubo un problema con el host de infinity free y se suspendio el dominio provocando que los usuarios no puedan ingresar al sitio.
+
+**Daily 13° :Jueves 2/10 |19:00hs | Documentación: Soledad**
+* **Asistencia: Completa**
+* **Objetivo:** Repartir actividad del sprint 2°
+* **Resumen:** Scrum master nos repartio tareas a cada intergrante del equipo siguindo consignas del sprint 2 .

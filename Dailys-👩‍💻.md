@@ -1,6 +1,6 @@
 ## **Sprint 1°**
 
-Configuración Inicial y Documentacion (02/09/25 - 16/09/25)
+Configuración Inicial y Documentación (02/09/25 - 16/09/25)
 
 
 ***
@@ -70,7 +70,7 @@ Configuración Inicial y Documentacion (02/09/25 - 16/09/25)
 
 * **Asistencia:** Claudia, Soledad, Anabella, Johana, Nadia.
 * **Objetivo:** terminar IEEE830, terminar Responsive, trabajar en Readme, hacer botón de carrito de compras
-* **Resumen:** Johana y Soledad hacen boton de compras online.
+* **Resumen:** Yohana y Soledad hacen boton de compras online.
 Anabella trabaja en el correcto funcionamiento Responsive.
  Claudia editó el formulario IEEE830 
 Nadia editó el readme.
@@ -81,7 +81,7 @@ Nadia editó el readme.
 
 * **Asistencia:** Claudia, Soledad, Anabella, Nadia, Gabriel.
 * **Objetivo** Revisar sprint 1°.
-* **Resumen** Se verificó que las tareas del sprint n° 1 se encuentren listas para la entrega. Gabriel llenó la planilla de historias de usuario, Anabella, Nadia y Claudia chequearon todo lo que hay que entregar.
+* **Resumen** Se verificó que las tareas del sprint N° 1 se encuentren listas para la entrega. Gabriel llenó la planilla de historias de usuario, Anabella, Nadia y Claudia chequearon todo lo que hay que entregar.
 
 ***
 
@@ -94,21 +94,27 @@ Nadia editó el readme.
 **Daily 12°: Jueves 19/09 | 17:00hs | Documentación: Soledad**
 * **Asistencia: Completa**
 * **Objetivo:** Entregar el sprint 1°
-* **Resumen:** Se modifico el sitio web Bookfilm de wordpress siguiendo las consignas del sprint n°1, hubo un problema con el host de infinity free y se suspendio el dominio provocando que los usuarios no puedan ingresar al sitio.
+* **Resumen:** Se modifico el sitio web Bookfilm de wordpress siguiendo las consignas del sprint n°1, hubo un problema con el host de infinity free y se suspendió el dominio provocando que los usuarios no puedan ingresar al sitio.
 
-## **Sprint 1°**
+## **Sprint 2°**
 
 **Daily 13° :Jueves 2/10 |19:00hs | Documentación: Soledad**
 * **Asistencia: Completa**
 * **Objetivo:** Repartir actividad del sprint 2°
-* **Resumen:** Scrum master nos repartio tareas a cada intergrante del equipo siguindo consignas del sprint 2.
+* **Resumen:** Scrum master nos repartió tareas a cada integrante del equipo siguiendo consignas del sprint 2.
 
 ***
 
-**Daily 14°: Sábado 04/09 | 20:30 | Documentación: Ana** 
+**Daily 14°: Sábado 04/10 | 20:30 | Documentación: Ana** 
 
 * **Asistencia:** Completa. 
 * **Objetivo:** Comenzar con las tareas del sprint 2°  
-* **Resumen:**  Claudia, Ana y Nadia se encargaron de realizar las paginas de información de los productos y modificar el IEEE830 teniendo en cuentas las correciónes
+* **Resumen:**  Claudia, Ana y Nadia se encargaron de realizar las paginas de información de los productos y modificar el IEEE830 teniendo en cuentas las correcciones
 
+***
+**Daily 15°: Domingo 05/10 | 09:00 | Documentación: Yohana** 
+
+* **Asistencia:** Grupo 2.
+* **Objetivo:** Trabajamos en quienes somos y las políticas de privacidad
+* **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos, el términos y condiciones y las políticas de privacidad de la página.
 ***

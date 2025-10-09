@@ -126,7 +126,7 @@ Nadia editó el readme.
 * **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos, el términos y condiciones y las políticas de privacidad de la página.
 ***
 
-**Daily 17°: Domingo 05/10 | 09:00 | Documentación: Yohana** 
+**Daily 17°: Miercolés 08/10 | 10:00 | Documentación: Ana** 
 
 * **Asistencia:** Grupo 1.
 * **Objetivo:** Hacer correcciones

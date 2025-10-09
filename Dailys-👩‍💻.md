@@ -118,3 +118,17 @@ Nadia editó el readme.
 * **Objetivo:** Trabajamos en quienes somos y las políticas de privacidad
 * **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos, el términos y condiciones y las políticas de privacidad de la página.
 ***
+
+**Daily 16°: Domingo 05/10 | 09:00 | Documentación: Yohana** 
+
+* **Asistencia:** Grupo 2.
+* **Objetivo:** Trabajamos en quienes somos y las políticas de privacidad
+* **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos, el términos y condiciones y las políticas de privacidad de la página.
+***
+
+**Daily 17°: Domingo 05/10 | 09:00 | Documentación: Yohana** 
+
+* **Asistencia:** Grupo 1.
+* **Objetivo:** Hacer correcciones
+* **Resumen:**  Hicimos correcciones teniendo en cuenta las devoluciones del sprint 1° y seguimos trabajando en el formulario de registro
+***

@@ -116,14 +116,14 @@ Nadia editó el readme.
 
 * **Asistencia:** Grupo 2.
 * **Objetivo:** Trabajamos en quienes somos y las políticas de privacidad
-* **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos, el términos y condiciones y las políticas de privacidad de la página.
+* **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos y las políticas de privacidad de la página.
 ***
 
-**Daily 16°: Domingo 05/10 | 09:00 | Documentación: Yohana** 
+**Daily 16°: Lunes 06/10 | 20:00 | Documentación: Gabriel** 
 
 * **Asistencia:** Grupo 2.
-* **Objetivo:** Trabajamos en quienes somos y las políticas de privacidad
-* **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos, el términos y condiciones y las políticas de privacidad de la página.
+* **Objetivo:** Continuamos trabajando en quienes somos y las políticas de privacidad
+* **Resumen:**  Soledad, Gabriel y Yohana continuamos con la creación y la descripción de quienes somos y las políticas de privacidad de la página.
 ***
 
 **Daily 17°: Miercolés 08/10 | 10:00 | Documentación: Ana** 
@@ -131,4 +131,18 @@ Nadia editó el readme.
 * **Asistencia:** Grupo 1.
 * **Objetivo:** Hacer correcciones
 * **Resumen:**  Hicimos correcciones teniendo en cuenta las devoluciones del sprint 1° y seguimos trabajando en el formulario de registro
+***
+
+**Daily 18°: Miercolés 08/10 | 20:30 | Documentación: Soledad** 
+
+* **Asistencia:** Grupo 2.
+* **Objetivo:** División de tareas
+* **Resumen:**  Nos dividimos la tarea de actualización del diagrama de clases, Modelo relacional y DER.
+***
+
+**Daily 19°: Jueves 09/10 | 19:10 | Documentación: Yohana** 
+
+* **Asistencia:** Grupo 2.
+* **Objetivo:** Actualización del diagrama de clases, Modelo relacional y DER.
+* **Resumen:** Trabajamos en la actualización del diagrama de clases, Modelo relacional y DER.
 ***

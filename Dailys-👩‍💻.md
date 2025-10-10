@@ -119,6 +119,13 @@ Nadia editó el readme.
 * **Resumen:**  Soledad, Gabriel y Yohana creamos la descripción de quienes somos y las políticas de privacidad de la página.
 ***
 
+**Daily 16°: Domingo 05/10 | 20:00 | Documentación: Gabriel**
+
+* **Asistencia:** Grupo completo.
+* **Objetivo:** controlar tareas de ambos grupos. 
+* **Resumen:** Revisamos las tareas divididas en cada grupo y asignamos nuevas, planeamos correcciones.
+
+***
 **Daily 16°: Lunes 06/10 | 20:00 | Documentación: Gabriel** 
 
 * **Asistencia:** Grupo 2.
@@ -126,14 +133,14 @@ Nadia editó el readme.
 * **Resumen:**  Soledad, Gabriel y Yohana continuamos con la creación y la descripción de quienes somos y las políticas de privacidad de la página.
 ***
 
-**Daily 17°: Miercolés 08/10 | 10:00 | Documentación: Ana** 
+**Daily 17°: Miércoles 08/10 | 10:00 | Documentación: Ana** 
 
 * **Asistencia:** Grupo 1.
 * **Objetivo:** Hacer correcciones
 * **Resumen:**  Hicimos correcciones teniendo en cuenta las devoluciones del sprint 1° y seguimos trabajando en el formulario de registro
 ***
 
-**Daily 18°: Miercolés 08/10 | 20:30 | Documentación: Soledad** 
+**Daily 18°: Miércoles 08/10 | 20:30 | Documentación: Soledad** 
 
 * **Asistencia:** Grupo 2.
 * **Objetivo:** División de tareas

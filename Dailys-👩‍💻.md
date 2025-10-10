@@ -126,30 +126,36 @@ Nadia editó el readme.
 * **Resumen:** Revisamos las tareas divididas en cada grupo y asignamos nuevas, planeamos correcciones.
 
 ***
-**Daily 16°: Lunes 06/10 | 20:00 | Documentación: Gabriel** 
+**Daily 17°: Lunes 06/10 | 20:00 | Documentación: Gabriel** 
 
 * **Asistencia:** Grupo 2.
 * **Objetivo:** Continuamos trabajando en quienes somos y las políticas de privacidad
 * **Resumen:**  Soledad, Gabriel y Yohana continuamos con la creación y la descripción de quienes somos y las políticas de privacidad de la página.
 ***
 
-**Daily 17°: Miércoles 08/10 | 10:00 | Documentación: Ana** 
+**Daily 18°: Miércoles 08/10 | 10:00 | Documentación: Ana** 
 
 * **Asistencia:** Grupo 1.
 * **Objetivo:** Hacer correcciones
 * **Resumen:**  Hicimos correcciones teniendo en cuenta las devoluciones del sprint 1° y seguimos trabajando en el formulario de registro
 ***
 
-**Daily 18°: Miércoles 08/10 | 20:30 | Documentación: Soledad** 
+**Daily 19°: Miércoles 08/10 | 20:30 | Documentación: Soledad** 
 
 * **Asistencia:** Grupo 2.
 * **Objetivo:** División de tareas
 * **Resumen:**  Nos dividimos la tarea de actualización del diagrama de clases, Modelo relacional y DER.
 ***
 
-**Daily 19°: Jueves 09/10 | 19:10 | Documentación: Yohana** 
+**Daily 20°: Jueves 09/10 | 19:10 | Documentación: Yohana** 
 
 * **Asistencia:** Grupo 2.
 * **Objetivo:** Actualización del diagrama de clases, Modelo relacional y DER.
 * **Resumen:** Trabajamos en la actualización del diagrama de clases, Modelo relacional y DER.
+***
+**Daily 21°: Jueves 09/10 | 19:10 | Documentación: Nadia** 
+
+* **Asistencia:** Grupo 1.
+* **Objetivo:** Corrección del formulario del registro de usuario,.
+* **Resumen:** Corrección realizada.
 ***

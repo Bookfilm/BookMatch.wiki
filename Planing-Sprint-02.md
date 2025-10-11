@@ -1,0 +1,11 @@
+“La planificación de Sprint es una reunión crítica, probablemente la más importante de Scrum. Una planificación de Sprint mal ejecutada puede arruinar por completo todo el Sprint. El propósito de la planificación de Sprint es proporcionar al equipo suficiente información como para que puedan trabajar en paz y sin interrupciones durante unas pocas semanas, y para ofrecer al Dueño de Producto suficiente confianza como para permitírselo.
+Una planificación de Sprint produce, concretamente:
+
+Una meta de Sprint.
+Una lista de miembros (y su nivel de dedicación, si no es del 100%)
+Una Pila de Sprint (lista de historias incluidas en el Sprint)
+Una fecha concreta para la Demo del Sprint.
+Un lugar y momento definidos para el Scrum Diario.
+
+La reunión que se realiza al comienzo de cada Sprint donde participa el equipo completo; sirve para inspeccionar el Product Backlog y que el equipo de desarrollo seleccione del Product Backlog Items en los que va a trabajar durante el siguiente Sprint. Durante esta reunión, el Propietario del producto presenta el Product Backlog actualizado que el equipo de desarrollo se encarga de estimar, además de intentar clarificar aquellos ítems que crea necesarios.
+Durante esta etapa se inspeccionan el Product Backlog, los acuerdos de la Retrospectiva, la capacidad y la Definition of Done y se adaptan el Sprint Backlog, Sprint Goal y el plan para poder alcanzar ese Sprint Goal.

@@ -1,17 +1,7 @@
-“La planificación de Sprint es una reunión crítica, probablemente la más importante de Scrum. Una planificación de Sprint mal ejecutada puede arruinar por completo todo el Sprint. El propósito de la planificación de Sprint es proporcionar al equipo suficiente información como para que puedan trabajar en paz y sin interrupciones durante unas pocas semanas, y para ofrecer al Dueño de Producto suficiente confianza como para permitírselo.
-Una planificación de Sprint produce, concretamente:
 
-Una meta de Sprint.
-Una lista de miembros (y su nivel de dedicación, si no es del 100%)
-Una Pila de Sprint (lista de historias incluidas en el Sprint)
-Una fecha concreta para la Demo del Sprint.
-Un lugar y momento definidos para el Scrum Diario.
+El equipo de BookMatch da comienzo a la Planning del Sprint 02, con el fin de entregar un MVP (Producto Mínimo Viable) entendida como una estrategia de desarrollo para lanzar un producto con las funciones esenciales, vamos a trabajar para cumplimentar con los Requerimientos Funcionales principales. 
 
-La reunión que se realiza al comienzo de cada Sprint donde participa el equipo completo; sirve para inspeccionar el Product Backlog y que el equipo de desarrollo seleccione del Product Backlog Items en los que va a trabajar durante el siguiente Sprint. Durante esta reunión, el Propietario del producto presenta el Product Backlog actualizado que el equipo de desarrollo se encarga de estimar, además de intentar clarificar aquellos ítems que crea necesarios.
-Durante esta etapa se inspeccionan el Product Backlog, los acuerdos de la Retrospectiva, la capacidad y la Definition of Done y se adaptan el Sprint Backlog, Sprint Goal y el plan para poder alcanzar ese Sprint Goal.
- # acá vamos a anotar lo que nos designamos en las issues, y las correcciones, en la practica bien hecha primero aca hubieramos designado las tareas y después las ponemos en las issues y projects/kanban y después cada uno a medida que las va resolviendo ls va moviendo de lugar en el tablero del kanban. Hay que poner que tipo de commit pautamos de escribir, que forma va a tener, encabezado, cuerpo y pie de pagina.Obligatorio o no por ejemplo el cuerpo de pagina.Esto es negociable como equipo.elegir el uso.
-Tambien poner que vamos tratr de hacer MVP  Producto Mínimo Viable es una estrategia de desarrollo para lanzar un producto con las funciones esenciales y obtener retroalimentación temprana del usuario.
-### Reunidos todos los integrantes en la plataforma Discord, revisamos la devolución del Sprint 01:
+Comenzamos revisando la devolución del Sprint 01:
 
 Devolución Sprint 1:
 "Estilos CSS, tienen uno por cada página, debería ser todo uno para conservar en todas el mismo estilo. El form de contacto no válida longitud de campos, iconos con Material design
@@ -24,7 +14,7 @@ La interacción entre clases es directa y no tiene jerarquía ni control.
 "Documento IEEE830: Los requerimientos Funcionales deberían ser más, no solo registro y Login. El Sprint Backlog, no son tareas técnicas, se desprenden de los RF, y de las US (ver y vincular con planilla de US). Las ISSUES deben estar también vinculadas las TK con las US, son requerimientos del cliente
 Faltan documentar Planning, las Review y la retrospectiva de cada Sprint. Hay Features commiteadas directamente al MAIN, y no develop".
 
-### También se leen a continuación los requerimientos para cumplir con el Sprint 02:
+También se leen a continuación los requerimientos para cumplir con el Sprint 02:
 
 Sprint 2: Construcción final del proyecto web
 Frontend:
@@ -48,9 +38,9 @@ Diagrama de Clases, Modelo Relacional y DER ACTUALIZADOS
 Todos los integrantes del equipo deberán colaborar con el proyecto mediante confirmaciones (commits) al código fuente y  tareas (issues) asignados. 
 Solo se evaluará el código disponible en la rama main o master (entregable).
 
-MVP  Producto Mínimo Viable es una estrategia de desarrollo para lanzar un producto con las funciones esenciales y obtener retroalimentación temprana del usuario.
-Con el fin de optimizar la organización de la distribución de las tareas, facilitar la comunicación grupal y obtener mejor rendimiento para lograr alcanzar MVP el equipo completo resuelve dividirnos en dos subequipos: Grupo 1(Ana, Claudia, Nadia), Grupo 2(Gabriel, Soledad, Yohana). 
+Con el fin de optimizar la organización de la distribución de las tareas, facilitar la comunicación grupal y obtener mejor rendimiento para lograr alcanzar el MVP, el equipo completo resuelve dividirnos en dos subequipos: Grupo 1(Ana, Claudia, Nadia), Grupo 2(Gabriel, Soledad, Yohana). 
 Manteniendo los canales de comunicación habilitados para todos los integrantes a través de Whatsapp para consultas generales, en la plataforma Discord para revisión de la documentación, en Visual Studio Code extensión Live Share para estructura de Código, Google Drive para compartir la documentación editable y para la observación de la evolución del MVP en progreso en https://bookmatchbf.netlify.app/.
 El equipo también acuerda que los commits solo tendrán un encabezado y un cuerpo a posteriori se implementará el pie de página. 
+Se designa al equipo N°1 las siguientes tareas:
 
 

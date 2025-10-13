@@ -1,0 +1,5 @@
+Durante la reunión de retrospectiva correspondiente al Sprint 02, se identificaron diversas dificultades en el desarrollo del proyecto. Entre los principales inconvenientes se destacaron los problemas de comprensión e interpretación de los diagramas, la ejecución de la base de datos para garantizar la persistencia de los datos y la realización de commits en Git, los cuales no siempre se efectuaron de manera ordenada o con la frecuencia necesaria.
+
+Asimismo, se observó la necesidad de completar la planilla IEEE 830, específicamente en la sección de requerimientos funcionales, junto con la planilla de historias de usuario, con el fin de mantener una documentación más clara y estructurada del proyecto.
+
+De cara a los próximos sprints, se acordó trabajar en la mejora del carrito de compras, optimizar la conexión entre la página web y la base de datos, realizar commits más frecuentes y descriptivos, y fortalecer la documentación general del proyecto. También se propuso una mejor distribución de las tareas entre los integrantes del equipo para favorecer una mayor eficiencia y colaboración.

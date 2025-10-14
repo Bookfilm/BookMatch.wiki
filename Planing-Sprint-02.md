@@ -40,7 +40,8 @@ Solo se evaluará el código disponible en la rama main o master (entregable).
 
 Con el fin de optimizar la organización de la distribución de las tareas, facilitar la comunicación grupal y obtener mejor rendimiento para lograr alcanzar el MVP, el equipo completo resuelve dividirnos en dos subequipos: Grupo 1(Ana, Claudia, Nadia), Grupo 2(Gabriel, Soledad, Yohana). 
 Manteniendo los canales de comunicación habilitados para todos los integrantes a través de Whatsapp para consultas generales, en la plataforma Discord para revisión de la documentación, en Visual Studio Code extensión Live Share para estructura de Código, Google Drive para compartir la documentación editable y para la observación de la evolución del MVP en progreso en https://bookmatchbf.netlify.app/.
-El equipo también acuerda que los commits solo tendrán un encabezado y un cuerpo a posteriori se implementará el pie de página. 
+El equipo también acuerda que los commits solo tendrán un encabezado y un cuerpo a posteriori se implementará el pie de página.
+por problemas varios el equipo N°1 trabajará desde la PC del integrante Claudia Farias, a fin de no descontinuar el avance del proyecto. 
 
 ### Se designa al equipo N°1 las siguientes tareas:
 - crear formulario de login y registro

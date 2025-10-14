@@ -166,3 +166,9 @@ Nadia editó el readme.
 * **Objetivo:** terminando los detalles de la entrega del sprint 2.
 * **Resumen:** estuvimos revisando que esten todas las tareas realizadas.
 ***
+**Daily 23°: lunes 13/10 | 22:40 | Documentación: Yohana** 
+
+* **Asistencia:** Grupo 2
+* **Objetivo:** Diagrama de modularización: 
+* **Resumen:**  Subimos los diagramas de modulización de Registro, Catalogo, Pagina de Inicio.
+***

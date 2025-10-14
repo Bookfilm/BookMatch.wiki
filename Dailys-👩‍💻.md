@@ -159,3 +159,10 @@ Nadia editó el readme.
 * **Objetivo:** Corrección del formulario del registro de usuario,.
 * **Resumen:** Corrección realizada.
 ***
+
+**Daily 22°: lunes 13/10 | 22:10 | Documentación: soledad** 
+
+* **Asistencia:** .
+* **Objetivo:** terminando los detalles de la entrega del sprint 2.
+* **Resumen:** estuvimos revisando que esten todas las tareas realizadas.
+***

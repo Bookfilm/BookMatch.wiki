@@ -169,6 +169,12 @@ Nadia editó el readme.
 **Daily 23°: lunes 13/10 | 22:40 | Documentación: Yohana** 
 
 * **Asistencia:** Grupo 2
-* **Objetivo:** Diagrama de modularización: 
-* **Resumen:**  Subimos los diagramas de modulización de Registro, Catalogo, Pagina de Inicio.
+* **Objetivo:** Diagrama de modularización
+* **Resumen:**  Subimos los diagramas de modulización de Registro, Catalogo, Pagina de Inicio y se realizo el merge a la rama main.
+***
+**Daily 24°: miercoles 15/10 | 19:50hs | Documentación: Ana** 
+
+* **Asistencia:** Grupo 2
+* **Objetivo:** Release
+* **Resumen:**  se realizo la release v0.1
 ***

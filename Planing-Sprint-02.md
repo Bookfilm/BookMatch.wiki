@@ -60,4 +60,4 @@ Faltan documentar Planning, las Review y la retrospectiva de cada Sprint. Hay Fe
 ### corrección:
 - "Documento IEEE830: Los requerimientos Funcionales deberían ser más, no solo registro y Login. El Sprint Backlog, no son tareas técnicas, se desprenden de los RF, y de las US (ver y vincular con planilla de US). Las ISSUES deben estar también vinculadas las TK con las US, son requerimientos del cliente
 Faltan documentar Planning, las Review y la retrospectiva de cada Sprint. Hay Features commiteadas directamente al MAIN, y no develop".
-Diagrama ER Flechas en dirección errónea
+Diagrama ER Flechas en dirección errónea.
